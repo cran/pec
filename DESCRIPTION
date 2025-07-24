@@ -1,8 +1,11 @@
 Package: pec
 Title: Prediction Error Curves for Risk Prediction Models in Survival
         Analysis
-Version: 2023.04.12
-Author: Thomas A. Gerds
+Version: 2025.06.24
+Authors@R: person(given = c("Thomas", "A."),
+                    family = "Gerds",
+                    role = c("aut", "cre"),
+                    email = "tag@biostat.ku.dk")
 Description: Validation of risk predictions obtained from survival models and
     competing risk models based on censored data using inverse weighting and
     cross-validation. Most of the 'pec' functionality has been moved to 'riskRegression'.
@@ -14,8 +17,9 @@ Suggests: party, cmprsk (>= 2.2-7), rpart, Hmisc (>= 3.14-4)
 Enhances: randomForestSRC
 Maintainer: Thomas A. Gerds <tag@biostat.ku.dk>
 License: GPL (>= 2)
-RoxygenNote: 7.2.1
+RoxygenNote: 7.3.2
 NeedsCompilation: yes
-Packaged: 2023-04-11 11:29:45 UTC; tag
+Packaged: 2025-07-24 07:06:19 UTC; tag
+Author: Thomas A. Gerds [aut, cre]
 Repository: CRAN
-Date/Publication: 2023-04-11 12:10:02 UTC
+Date/Publication: 2025-07-24 14:30:02 UTC
